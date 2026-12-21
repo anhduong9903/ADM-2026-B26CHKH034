@@ -1,0 +1,18 @@
+[
+  {
+    "hour": 8,
+    "observations": 519,
+    "total_cnt": 133294,
+    "spark_avg": 256.82851637764935,
+    "python_avg": 256.82851637764935,
+    "matched": true
+  },
+  {
+    "hour": 17,
+    "observations": 519,
+    "total_cnt": 134106,
+    "spark_avg": 258.39306358381504,
+    "python_avg": 258.39306358381504,
+    "matched": true
+  }
+]

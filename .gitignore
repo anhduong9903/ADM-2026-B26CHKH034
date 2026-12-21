@@ -1,0 +1,20 @@
+# Local Python, Spark and editor artifacts
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+lake/
+models/
+stream/
+checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+.idea/
+.vscode/
+# Generated dataset: recreate offline from scripts/generate_data.py
+data/raw/
